@@ -1,1 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
+<title>LETRAS | Beatriz Balbir</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #faf7f2;
+  color: #423943;
+  font-family: Georgia, serif;
+}
+
+header {
+  padding: 35px 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+nav a {
+  color: #66516a;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+nav a:hover,
+nav a.activo {
+  color: #977c9d;
+  text-decoration: underline;
+  text-underline-offset: 8px;
+}
+
+main {
+  max-width: 1050px;
+  margin: auto;
+  padding: 65px 25px 100px;
+}
+
+h1 {
+  text-align: center;
+  font-size: clamp(45px, 8vw, 82px);
+  font-weight: normal;
+  letter-spacing: 6px;
+  margin: 20px 0 70px;
+}
+
+.filtros {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 35px;
+  margin-bottom: 85px;
+}
+
+.filtros button {
+  background: transparent;
+  border: none;
+  color: #66516a;
+  font-family: Georgia, serif;
+  font-size: 14px;
+  letter-spacing: 3px;
+  cursor: pointer;
+  padding: 10px 0;
+}
+
+.filtros button.activo {
+  border-bottom: 1px solid #977c9d;
+}
+
+.publicacion {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 45px;
+  align-items: center;
+  padding: 45px 0;
+  border-bottom: 1px solid #ded1da;
+}
+
+.publicacion img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.categoria {
+  font-size: 13px;
+  letter-spacing: 3px;
+  color: #977c9d;
+}
+
+.publicacion h2 {
+  font-size: clamp(25px, 4vw, 36px);
+  font-weight: normal;
+  margin: 18px 0;
+}
+
+.etiqueta {
+  color: #977c9d;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.extracto {
+  font-size: 19px;
+  font-style: italic;
+  line-height: 1.9;
+  margin: 30px 0;
+}
+
+.leer {
+  color: #977c9d;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.texto-completo {
+  display: none;
+  margin-top: 25px;
+  line-height: 1.9;
+  font-size: 18px;
+}
+
+.texto-completo.visible {
+  display: block;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  color: #9b8a98;
+  font-size: 13px;
+}
+
+@media (max-width: 650px) {
+  nav {
+    gap: 15px;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .publicacion {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .publicacion img {
+    max-width: 260px;
+  }
+
+  .filtros {
+    gap: 20px;
+    margin-bottom: 40px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav aria-label="Menú principal">
+  <a href="index.html">INICIO</a>
+  <a href="grafia.html">GRAFÍA</a>
+  <a href="letras.html" class="activo">LETRAS</a>
+  <a href="publicaciones.html">PUBLICACIONES</a>
+  <a href="index.html#azulrojo">ARTETERAPIA GESTALT</a>
+  <a href="sobre-mi.html">SOBRE MÍ</a>
+  <a href="contacto.html">CONTACTO</a>
+</nav>
+</header>
+
+<main>
+
+<h1>LETRAS</h1>
+
+<div class="filtros">
+  <button class="activo" data-filtro="todas">TODAS</button>
+  <button data-filtro="poesia">POESÍA</button>
+  <button data-filtro="miradas">MIRADAS</button>
+</div>
+
+<!-- PUBLICACIÓN DE EJEMPLO -->
+
+<article class="publicacion" data-categoria="poesia">
+
+  <div>
+    <img src="portada.png"
+         alt="Composición fotográfica de rosas">
+  </div>
+
+  <div>
+    <span class="categoria">POESÍA</span>
+
+    <h2>Ser para dejar de contener</h2>
+
+    <span class="etiqueta">RESONANCIAS</span>
+
+    <p class="extracto">
+      Ser para dejar de contener<br>
+      contenedor de quimeras<br>
+      quimeras de encierro<br>
+      entierro cerrojos y dados sin seises
+    </p>
+
+    <a href="#" class="leer"
+       onclick="mostrarTexto(event, this)">
+       LEER MÁS →
+    </a>
+
+    <div class="texto-completo">
+      <p>
+        Aquí podrás incorporar el poema completo
+        cuando quieras publicarlo.
+      </p>
+    </div>
+  </div>
+
+</article>
+
+</main>
+
+<footer>
+© Beatriz Balbir · Libro de artista digital
+</footer>
+
+<script>
+function mostrarTexto(event, enlace) {
+  event.preventDefault();
+
+  const texto = enlace.nextElementSibling;
+  const abierto = texto.classList.toggle("visible");
+
+  enlace.textContent = abierto
+    ? "LEER MENOS ↑"
+    : "LEER MÁS →";
+}
+
+const botones = document.querySelectorAll(".filtros button");
+const publicaciones = document.querySelectorAll(".publicacion");
+
+botones.forEach(boton => {
+  boton.addEventListener("click", () => {
+    botones.forEach(b => b.classList.remove("activo"));
+    boton.classList.add("activo");
+
+    const filtro = boton.dataset.filtro;
+
+    publicaciones.forEach(publicacion => {
+      const categoria = publicacion.dataset.categoria;
+
+      publicacion.style.display =
+        filtro === "todas" || filtro === categoria
+        ? "grid"
+        : "none";
+    });
+  });
+});
+</script>
+
+</body>
+</html>
