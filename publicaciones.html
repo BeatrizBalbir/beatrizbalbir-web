@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+ 
+<title>PUBLICACIONES | Beatriz Balbir</title>
+ 
+<style>
+* {
+box-sizing: border-box;
+}
+ 
+body {
+margin: 0;
+background: #faf7f2;
+color: #423943;
+font-family: Georgia, serif;
+text-align: center;
+}
+ 
+header {
+padding: 35px 20px;
+}
+ 
+nav {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 22px;
+}
+ 
+nav a {
+color: #66516a;
+text-decoration: none;
+font-family: Arial, sans-serif;
+font-size: 12px;
+letter-spacing: 2px;
+line-height: 1.8;
+}
+ 
+nav a:hover,
+nav a.activo {
+color: #977c9d;
+text-decoration: underline;
+text-underline-offset: 8px;
+}
+ 
+main {
+max-width: 1200px;
+margin: auto;
+padding: 60px 25px 110px;
+}
+ 
+h1 {
+font-size: clamp(40px, 7vw, 75px);
+font-weight: normal;
+letter-spacing: 5px;
+margin: 20px 0 85px;
+}
+ 
+.libros {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 45px;
+align-items: start;
+}
+ 
+.libro {
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+ 
+.portada {
+height: 350px;
+width: 100%;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+ 
+.portada img {
+max-width: 100%;
+max-height: 100%;
+width: auto;
+height: auto;
+object-fit: contain;
+}
+ 
+.libro h2 {
+font-size: 24px;
+font-weight: normal;
+margin: 35px 0 25px;
+min-height: 60px;
+}
+ 
+.boton {
+display: inline-block;
+padding: 15px 24px;
+border: 1px solid #977c9d;
+color: #66516a;
+text-decoration: none;
+font-family: Georgia, serif;
+font-size: 12px;
+letter-spacing: 2px;
+}
+ 
+.boton:hover {
+background: #eee5e9;
+}
+ 
+footer {
+padding: 35px 20px;
+color: #9b8a98;
+font-size: 13px;
+border-top: 1px solid #eee5e9;
+}
+ 
+@media (max-width: 750px) {
+.libros {
+grid-template-columns: 1fr;
+gap: 80px;
+}
+ 
+.portada {
+height: 320px;
+}
+ 
+.libro h2 {
+min-height: auto;
+}
+ 
+nav {
+gap: 14px;
+}
+ 
+nav a {
+font-size: 11px;
+}
+}
+</style>
+</head>
+ 
+<body>
+ 
+<header>
+<nav aria-label="Menú principal">
+<a href="index.html">INICIO</a>
+<a href="grafia.html">GRAFÍA</a>
+<a href="letras.html">LETRAS</a>
+<a href="publicaciones.html" class="activo">PUBLICACIONES</a>
+<a href="index.html#azulrojo">ARTETERAPIA GESTALT</a>
+<a href="sobre-mi.html">SOBRE MÍ</a>
+<a href="contacto.html">CONTACTO</a>
+</nav>
+</header>
+ 
+<main>
+ 
+<h1>PUBLICACIONES</h1>
+ 
+<div class="libros">
+ 
+<!-- LIBRO 1 -->
+<article class="libro">
+<div class="portada">
+<img src="portada_olfatos.jpg"
+alt="Portada de Limpio olfatos violentos">
+</div>
+ 
+<h2>Limpio olfatos violentos</h2>
+ 
+<span class="boton">CONOCER EL LIBRO</span>
+</article>
+ 
+<!-- LIBRO 2 -->
+<article class="libro">
+<div class="portada">
+<img src="portada_los_verded.png"
+alt="Portada de Los verdes del maíz">
+</div>
+ 
+<h2>Los verdes del maíz</h2>
+ 
+<span class="boton">CONOCER EL LIBRO</span>
+</article>
+ 
+<!-- LIBRO 3 -->
+<article class="libro">
+<div class="portada">
+<img src="ÁNCORA.png"
+alt="Portada de Áncora">
+</div>
+ 
+<h2>Áncora</h2>
+ 
+<span class="boton">CONOCER EL LIBRO</span>
+</article>
+ 
+</div>
+ 
+</main>
+ 
+<footer>
+© Beatriz Balbir · Libro de artista digital
+</footer>
+ 
+</body>
+</html>
+💜 Una cosa importante
