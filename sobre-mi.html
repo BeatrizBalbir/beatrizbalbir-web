@@ -1,1 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
+<title>SOBRE MÍ | Beatriz Balbir</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #faf7f2;
+  color: #423943;
+  font-family: Georgia, serif;
+}
+
+header {
+  padding: 35px 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+nav a {
+  color: #66516a;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  line-height: 1.8;
+}
+
+nav a:hover,
+nav a.activo {
+  color: #977c9d;
+  text-decoration: underline;
+  text-underline-offset: 8px;
+}
+
+main {
+  max-width: 1150px;
+  margin: auto;
+  padding: 55px 25px 100px;
+}
+
+h1 {
+  text-align: center;
+  font-size: clamp(38px, 6vw, 65px);
+  font-weight: normal;
+  letter-spacing: 5px;
+  margin: 20px 0 15px;
+}
+
+.line {
+  width: 70px;
+  height: 1px;
+  background: #977c9d;
+  margin: 35px auto 65px;
+}
+
+.presentacion {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.fotografia {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 45px;
+}
+
+.fotografia img {
+  display: block;
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+}
+
+.texto h2 {
+  font-size: clamp(30px, 4vw, 45px);
+  font-weight: normal;
+  margin: 0 0 30px;
+}
+
+.texto p {
+  font-size: 19px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.boton {
+  display: inline-block;
+  padding: 14px 22px;
+  border: 1px solid #977c9d;
+  color: #66516a;
+  text-decoration: none;
+  font-family: Georgia, serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.boton:hover {
+  background: #eee5e9;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 20px;
+  color: #9b8a98;
+  font-size: 13px;
+  border-top: 1px solid #eee5e9;
+}
+
+@media (max-width: 750px) {
+  .presentacion {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .fotografia {
+    padding-top: 0;
+  }
+
+  .fotografia img {
+    max-width: 230px;
+  }
+
+  .texto {
+    text-align: center;
+  }
+
+  .botones {
+    justify-content: center;
+  }
+
+  nav {
+    gap: 14px;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav aria-label="Menú principal">
+  <a href="index.html">INICIO</a>
+  <a href="grafia.html">GRAFÍA</a>
+  <a href="letras.html">LETRAS</a>
+  <a href="publicaciones.html">PUBLICACIONES</a>
+  <a href="index.html#azulrojo">ARTETERAPIA GESTALT</a>
+  <a href="sobre-mi.html" class="activo">SOBRE MÍ</a>
+  <a href="contacto.html">CONTACTO</a>
+</nav>
+</header>
+
+<main>
+
+<h1>SOBRE MÍ</h1>
+<div class="line"></div>
+
+<div class="presentacion">
+
+  <div class="fotografia">
+    <img src="sobre_mi.jpg"
+         alt="Fotografía artística de la sección Sobre mí">
+  </div>
+
+  <div class="texto">
+
+    <h2>Beatriz Balbir</h2>
+
+    <p>
+      Mi relación con el arte nace de la necesidad
+      de entender, comunicar y transformar mi realidad.
+    </p>
+
+    <p>
+      Entre la poesía, la imagen y la acción artística,
+      exploro la identidad, la memoria y el autoconocimiento.
+      Me interesa el cuerpo como lugar donde emerge aquello
+      que aún desconocemos de nosotros mismos.
+    </p>
+
+    <p>
+      En AZULROJO | Arte y Sanación, mi práctica creativa
+      dialoga con la terapia Gestalt y la arteterapia humanista
+      en propuestas de acompañamiento personal a través del arte.
+    </p>
+
+    <div class="botones">
+      <a class="boton" href="index.html#azulrojo">
+        CONOCE AZULROJO
+      </a>
+
+      <a class="boton" href="contacto.html">
+        SOLICITA INFORMACIÓN
+      </a>
+    </div>
+
+  </div>
+
+</div>
+
+</main>
+
+<footer>
+© Beatriz Balbir · Libro de artista digital
+</footer>
+
+</body>
+</html>
