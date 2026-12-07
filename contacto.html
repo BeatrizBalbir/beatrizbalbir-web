@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <title>CONTACTO | Beatriz Balbir</title>
 
 <style>
@@ -55,10 +57,10 @@ main {
 }
 
 h1 {
-  font-size: clamp(40px, 7vw, 70px);
+  font-size: clamp(30px, 5vw, 48px);
   font-weight: normal;
   letter-spacing: 5px;
-  margin-bottom: 35px;
+  margin: 0 0 45px;
 }
 
 .frase {
@@ -66,6 +68,7 @@ h1 {
   font-style: italic;
   color: #766675;
   line-height: 1.8;
+  margin: 0;
 }
 
 .line {
@@ -81,12 +84,20 @@ h1 {
   border: 1px solid #977c9d;
   color: #66516a;
   text-decoration: none;
+  font-family: Georgia, serif;
   font-size: 13px;
   letter-spacing: 2px;
 }
 
 .boton:hover {
   background: #eee5e9;
+}
+
+.correo {
+  margin-top: 35px;
+  font-size: clamp(16px, 2.5vw, 21px);
+  color: #66516a;
+  overflow-wrap: anywhere;
 }
 
 footer {
@@ -113,13 +124,15 @@ footer {
 
 <header>
 <nav aria-label="Menú principal">
-  <a href="index.html">INICIO</a>
-  <a href="grafia.html">GRAFÍA</a>
-  <a href="letras.html">LETRAS</a>
-  <a href="publicaciones.html">PUBLICACIONES</a>
-  <a href="index.html#azulrojo">ARTETERAPIA GESTALT</a>
-  <a href="sobre-mi.html">SOBRE MÍ</a>
-  <a href="contacto.html" class="activo">CONTACTO</a>
+
+<a href="index.html">INICIO</a>
+<a href="grafia.html">GRAFÍA</a>
+<a href="letras.html">LETRAS</a>
+<a href="publicaciones.html">PUBLICACIONES</a>
+<a href="index.html#azulrojo">ARTETERAPIA GESTALT</a>
+<a href="sobre-mi.html">SOBRE MÍ</a>
+<a href="contacto.html" class="activo">CONTACTO</a>
+
 </nav>
 </header>
 
@@ -134,9 +147,13 @@ Hablemos de lo que te convoca
 <div class="line"></div>
 
 <a class="boton"
-   href="mailto:beatrizbalbir@gmail.com?subject=Contacto%20desde%20tu%20web">
+href="mailto:beatrizbalbir@gmail.com?subject=Contacto%20desde%20tu%20web">
 ✉ ESCRÍBEME
 </a>
+
+<p class="correo">
+beatrizbalbir@gmail.com
+</p>
 
 </main>
 
