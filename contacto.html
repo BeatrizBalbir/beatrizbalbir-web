@@ -1,1 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CONTACTO | Beatriz Balbir</title>
 
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #faf7f2;
+  color: #423943;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+
+header {
+  padding: 35px 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+nav a {
+  color: #66516a;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  line-height: 1.8;
+}
+
+nav a:hover,
+nav a.activo {
+  color: #977c9d;
+  text-decoration: underline;
+  text-underline-offset: 8px;
+}
+
+main {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 70px 24px;
+}
+
+h1 {
+  font-size: clamp(40px, 7vw, 70px);
+  font-weight: normal;
+  letter-spacing: 5px;
+  margin-bottom: 35px;
+}
+
+.frase {
+  font-size: clamp(19px, 3vw, 25px);
+  font-style: italic;
+  color: #766675;
+  line-height: 1.8;
+}
+
+.line {
+  width: 90px;
+  height: 1px;
+  background: #c7a9bd;
+  margin: 45px auto;
+}
+
+.boton {
+  display: inline-block;
+  padding: 16px 30px;
+  border: 1px solid #977c9d;
+  color: #66516a;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.boton:hover {
+  background: #eee5e9;
+}
+
+footer {
+  padding: 35px 20px;
+  color: #9b8a98;
+  font-size: 13px;
+  border-top: 1px solid #eee5e9;
+}
+
+@media (max-width: 600px) {
+  nav {
+    gap: 14px;
+  }
+
+  nav a {
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav aria-label="Menú principal">
+  <a href="index.html">INICIO</a>
+  <a href="grafia.html">GRAFÍA</a>
+  <a href="letras.html">LETRAS</a>
+  <a href="publicaciones.html">PUBLICACIONES</a>
+  <a href="index.html#azulrojo">ARTETERAPIA GESTALT</a>
+  <a href="sobre-mi.html">SOBRE MÍ</a>
+  <a href="contacto.html" class="activo">CONTACTO</a>
+</nav>
+</header>
+
+<main>
+
+<h1>CONTACTO</h1>
+
+<p class="frase">
+Hablemos de lo que te convoca
+</p>
+
+<div class="line"></div>
+
+<a class="boton"
+   href="mailto:beatrizbalbir@gmail.com?subject=Contacto%20desde%20tu%20web">
+✉ ESCRÍBEME
+</a>
+
+</main>
+
+<footer>
+© Beatriz Balbir · Libro de artista digital
+</footer>
+
+</body>
+</html>
