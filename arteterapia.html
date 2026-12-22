@@ -106,3 +106,168 @@ h1 {
 .servicio .detalle {
   width: 75px;
   height: 2px;
+  margin: 0 auto 20px;
+  background: #577d98;
+}
+
+.servicio:nth-child(2) .detalle {
+  background: #a74d58;
+}
+
+.servicio p {
+  font-size: 19px;
+  line-height: 1.5;
+  font-style: italic;
+  color: #66516a;
+  margin: 0;
+}
+
+.actividades {
+  padding: 10px 0 55px;
+}
+
+.actividades h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: normal;
+  letter-spacing: 3px;
+  margin: 0 0 20px;
+}
+
+.actividades .detalle {
+  width: 75px;
+  height: 2px;
+  background: #577d98;
+  margin: 0 auto 25px;
+}
+
+.actividades p {
+  max-width: 650px;
+  margin: auto;
+  font-size: 22px;
+  line-height: 1.5;
+  font-style: italic;
+  color: #66516a;
+}
+
+.boton {
+  display: inline-block;
+  padding: 17px 32px;
+  border: 1px solid #977c9d;
+  color: #66516a;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.boton:hover {
+  background: #eee5e9;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 20px;
+  color: #9b8a98;
+  font-size: 13px;
+  border-top: 1px solid #eee5e9;
+}
+
+@media (max-width: 750px) {
+  .servicios {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-bottom: 55px;
+  }
+
+  .logo {
+    max-width: 100%;
+  }
+
+  .actividades p {
+    font-size: 19px;
+  }
+
+  nav {
+    gap: 14px;
+  }
+
+  nav a {
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav aria-label="Menú principal">
+  <a href="index.html">INICIO</a>
+  <a href="grafia.html">GRAFÍA</a>
+  <a href="letras.html">LETRAS</a>
+  <a href="publicaciones.html">PUBLICACIONES</a>
+  <a href="arteterapia.html" class="activo">ARTETERAPIA GESTALT</a>
+  <a href="sobre-mi.html">SOBRE MÍ</a>
+  <a href="contacto.html">CONTACTO</a>
+</nav>
+</header>
+
+<main>
+
+<h1>ARTETERAPIA GESTALT</h1>
+
+<img class="logo"
+     src="ESTE.png"
+     alt="AZULROJO | Arte y Sanación">
+
+<p class="descripcion">
+Un espacio de acompañamiento a través de la creatividad,
+la conciencia corporal y la terapia Gestalt
+</p>
+
+<div class="linea"></div>
+
+<section class="servicios">
+
+  <div class="servicio">
+    <h2>ACOMPAÑAMIENTO INDIVIDUAL</h2>
+    <div class="detalle"></div>
+    <p>
+      Sesiones de terapia Gestalt y arteterapia humanista.
+    </p>
+  </div>
+
+  <div class="servicio">
+    <h2>TALLERES Y EXPERIENCIAS</h2>
+    <div class="detalle"></div>
+    <p>
+      Propuestas grupales de exploración y creación artística.
+    </p>
+  </div>
+
+</section>
+
+<section class="actividades">
+
+  <h2>PRÓXIMAS ACTIVIDADES</h2>
+  <div class="detalle"></div>
+
+  <p>
+    Próximamente, nuevos espacios para crear,
+    explorar y encontrarnos
+  </p>
+
+</section>
+
+<a class="boton" href="contacto.html">
+SOLICITA INFORMACIÓN
+</a>
+
+</main>
+
+<footer>
+© Beatriz Balbir · Libro de artista digital
+</footer>
+
+</body>
+</html>
