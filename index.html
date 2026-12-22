@@ -90,4 +90,147 @@ h1 {
 }
 
 .poem {
+  max-width: 520px;
+  font-size: 21px;
+  font-style: italic;
+  line-height: 1.7;
+  color: #766675;
+}
 
+/* POESÍA */
+
+.poesia {
+  background: #faf7f2;
+  text-align: center;
+  padding: 50px 20px 65px;
+}
+
+.poesia h2 {
+  font-size: clamp(30px, 5vw, 52px);
+  font-weight: normal;
+  color: #423943;
+  letter-spacing: 3px;
+  margin: 0 0 25px;
+}
+
+.poesia-versos {
+  font-size: clamp(17px, 2vw, 21px);
+  font-style: italic;
+  line-height: 1.7;
+  margin: 0 auto 35px;
+}
+
+.boton-youtube {
+  display: inline-block;
+  padding: 16px 24px;
+  border: 1px solid #423943;
+  color: #423943;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 2px;
+  line-height: 1.8;
+}
+
+.boton-youtube:hover {
+  background: #eee5e9;
+}
+
+footer {
+  padding: 35px 20px;
+  color: #9b8a98;
+  font-size: 13px;
+  border-top: 1px solid #eee5e9;
+}
+
+@media (max-width: 600px) {
+  nav {
+    gap: 14px;
+  }
+
+  nav a {
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    letter-spacing: 2px;
+  }
+
+  .portada-imagen {
+    width: 95%;
+  }
+
+  .poem {
+    font-size: 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav aria-label="Menú principal">
+  <a href="index.html" class="activo">INICIO</a>
+  <a href="grafia.html">GRAFÍA</a>
+  <a href="letras.html">LETRAS</a>
+  <a href="publicaciones.html">PUBLICACIONES</a>
+  <a href="arteterapia.html">ARTETERAPIA GESTALT</a>
+  <a href="sobre-mi.html">SOBRE MÍ</a>
+  <a href="contacto.html">CONTACTO</a>
+</nav>
+</header>
+
+<main>
+
+<h1>BEATRIZ BALBIR</h1>
+
+<div class="subtitle">
+CONCIENCIA · IMAGEN · PALABRA
+</div>
+
+<div class="line"></div>
+
+<img
+  src="portada.png"
+  alt="Composición fotográfica de rosas"
+  class="portada-imagen">
+
+<div class="poem">
+Un espacio donde el cuerpo,<br>
+el ritual y la creación<br>
+se encuentran.
+</div>
+
+</main>
+
+<section class="poesia">
+
+<h2>POESÍA</h2>
+
+<p class="poesia-versos">
+Ser para dejar de contener<br>
+contenedor de quimeras<br>
+quimeras de encierro<br>
+entierro cerrojos y dados sin seises
+</p>
+
+<div class="line"></div>
+
+<a
+  href="https://youtube.com/@beatrizbalbir6486?si=bvkRxVtyNYvTgEfl"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="boton-youtube">
+▶ DESCUBRE MI CANAL DE YOUTUBE
+</a>
+
+</section>
+
+<footer>
+© Beatriz Balbir · Libro de artista digital
+</footer>
+
+</body>
+</html>
