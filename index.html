@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
@@ -9,7 +8,6 @@
 <title>Beatriz Balbir | Conciencia, Imagen y Palabra</title>
 
 <style>
-
 * {
   box-sizing: border-box;
 }
@@ -27,7 +25,7 @@ body {
 }
 
 header {
-  padding: 35px 20px;
+  padding: 25px 20px;
   background: #faf7f2;
 }
 
@@ -47,38 +45,40 @@ nav a {
   line-height: 1.8;
 }
 
-nav a:hover {
-  color: #b58ba9;
+nav a:hover,
+nav a.activo {
+  color: #977c9d;
+  text-decoration: underline;
+  text-underline-offset: 8px;
 }
 
 main {
-  min-height: 80vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  padding: 70px 24px;
+  padding: 45px 24px 55px;
 }
 
 h1 {
   font-size: clamp(40px, 8vw, 82px);
   font-weight: normal;
   letter-spacing: 5px;
-  margin: 0 0 25px;
+  margin: 0 0 18px;
 }
 
 .subtitle {
   color: #977c9d;
   font-size: 18px;
   letter-spacing: 4px;
-  line-height: 1.8;
+  line-height: 1.6;
 }
 
 .line {
   width: 90px;
   height: 1px;
   background: #c7a9bd;
-  margin: 45px auto;
+  margin: 30px auto;
 }
 
 .portada-imagen {
@@ -86,220 +86,8 @@ h1 {
   width: 80%;
   max-width: 850px;
   height: auto;
-  margin: 30px auto 45px;
+  margin: 15px auto 30px;
 }
 
 .poem {
-  max-width: 520px;
-  font-size: 21px;
-  font-style: italic;
-  line-height: 1.9;
-  color: #766675;
-}
 
-/* ARTETERAPIA GESTALT */
-
-#azulrojo {
-  padding: 90px 24px;
-  background: #ffffff;
-}
-
-#azulrojo h2 {
-  font-size: 27px;
-  font-weight: normal;
-  letter-spacing: 4px;
-  color: #66516a;
-}
-
-.azulrojo-logo {
-  display: block;
-  width: 100%;
-  max-width: 480px;
-  height: auto;
-  margin: 40px auto;
-}
-
-.azulrojo-contenido {
-  max-width: 650px;
-  margin: auto;
-  font-size: 18px;
-  line-height: 1.9;
-  color: #766675;
-}
-
-/* POESIA */
-
-.poesia {
-  background: #faf7f2;
-  text-align: center;
-  padding: 100px 20px;
-}
-
-.poesia h2 {
-  font-size: clamp(30px, 5vw, 52px);
-  font-weight: normal;
-  color: #423943;
-  letter-spacing: 3px;
-}
-
-.poesia-subtitulo {
-  font-size: 18px;
-  letter-spacing: 8px;
-  margin-bottom: 65px;
-}
-
-.poesia-versos {
-  font-size: clamp(17px, 2vw, 21px);
-  font-style: italic;
-  line-height: 2;
-  margin-bottom: 65px;
-}
-
-.boton-youtube {
-  display: inline-block;
-  padding: 16px 24px;
-  border: 1px solid #423943;
-  color: #423943;
-  text-decoration: none;
-  font-size: 12px;
-  letter-spacing: 2px;
-  line-height: 1.8;
-}
-
-footer {
-  padding: 35px 20px;
-  color: #9b8a98;
-  font-size: 13px;
-  border-top: 1px solid #eee5e9;
-}
-
-@media (max-width: 600px) {
-  nav {
-    gap: 14px;
-  }
-
-  nav a {
-    font-size: 11px;
-    letter-spacing: 1px;
-  }
-
-  .subtitle {
-    font-size: 14px;
-    letter-spacing: 2px;
-  }
-
-  .portada-imagen {
-    width: 95%;
-  }
-
-  .poem {
-    font-size: 18px;
-  }
-}
-
-</style>
-</head>
-
-<body>
-
-<header>
-<nav aria-label="Menú principal">
-
-<a href="index.html">INICIO</a>
-<a href="grafia.html">GRAFÍA</a>
-<a href="#letras">LETRAS</a>
-<a href="#publicaciones">PUBLICACIONES</a>
-<a href="#azulrojo">ARTETERAPIA GESTALT</a>
-<a href="#sobre-mi">SOBRE MÍ</a>
-<a href="#contacto">CONTACTO</a>
-
-</nav>
-</header>
-
-<!-- PORTADA -->
-
-<main id="inicio">
-
-<h1>BEATRIZ BALBIR</h1>
-
-<div class="subtitle">
-CONCIENCIA · IMAGEN · PALABRA
-</div>
-
-<div class="line"></div>
-
-<img
-src="portada.png"
-alt="Composición fotográfica de rosas"
-class="portada-imagen">
-
-<div class="poem">
-Un espacio donde el cuerpo,<br>
-el ritual y la creación<br>
-se encuentran.
-</div>
-
-</main>
-
-<!-- ARTETERAPIA GESTALT -->
-
-<section id="azulrojo">
-
-<h2>ARTETERAPIA GESTALT</h2>
-
-<img
-src="ESTE.png"
-alt="Logotipo de AZULROJO | Arte y Sanación"
-class="azulrojo-logo">
-
-<div class="azulrojo-contenido">
-
-<h3>AZULROJO | Arte y Sanación</h3>
-
-<p>
-Un espacio de acompañamiento a través del arte,
-la creatividad y la arteterapia Gestalt.
-</p>
-
-<p>
-Un lugar para explorar, crear y conectar
-con nuestra experiencia a través de la expresión artística.
-</p>
-
-</div>
-
-</section>
-
-<!-- POESIA Y YOUTUBE -->
-
-<section class="poesia">
-
-
-<p class="poesia-subtitulo">
-POESÍA
-</p>
-
-<p class="poesia-versos">
-Ser para dejar de contener<br>
-contenedor de quimeras<br>
-quimeras de encierro<br>
-entierro cerrojos y dados sin seises
-</p>
-  <div class="line"></div>
-
-<a
-href="https://youtube.com/@beatrizbalbir6486?si=bvkRxVtyNYvTgEfl"
-target="_blank"
-rel="noopener noreferrer"
-class="boton-youtube">
-▶ DESCUBRE MI CANAL DE YOUTUBE
-</a>
-
-</section>
-
-<footer>
-© Beatriz Balbir · Libro de artista digital
-</footer>
-
-</body>
-</html>
